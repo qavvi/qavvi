@@ -10,6 +10,16 @@ npm install @qavvi/capsules
 
 [Payment guide](https://github.com/qavvi/qavvi-agent-kit/blob/main/docs/mainnet-payments.md) · [React integration](https://github.com/qavvi/qavvi-agent-kit/blob/main/docs/react.md) · [SDK releases](https://github.com/qavvi/qavvi-agent-kit/releases) · [npm](https://www.npmjs.com/package/@qavvi/capsules)
 
+## $QAVVI token
+
+Official mint address (CA) on Solana mainnet
+
+```text
+F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump
+```
+
+[Solana Explorer](https://explorer.solana.com/address/F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump) · [Pump.fun](https://pump.fun/coin/F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump) · [Holder benefits](https://qavvi.xyz/network#product-roadmap)
+
 ## Test your Solana integration
 
 - **Will the transaction still fit?** The [Solana Readiness Action](https://github.com/qavvi/solana-readiness-action) checks signatures and estimates how much space your transaction would need with ML-DSA-44 signers. Run it offline in pull requests.
